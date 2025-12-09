@@ -1,0 +1,35 @@
+Virtual Lab Configuration
+=========================
+
+NETWORK SETUP:
+--------------
+Topology: Star Network
+Gateway: pfSense (192.168.1.1)
+Target: Ubuntu Server (192.168.1.100)
+Attacker: Kali Linux (192.168.1.103)
+Subnet: 192.168.1.0/24
+
+VIRTUAL MACHINES:
+-----------------
+1. pfSense 2.7.2
+   - Role: Firewall/Router
+   - RAM: 1024 MB
+   - Storage: 10 GB
+
+2. Ubuntu Server 22.04
+   - Role: Target System
+   - RAM: 2048 MB
+   - Storage: 20 GB
+
+3. Kali Linux 2023.4
+   - Role: Attacker/Testing
+   - RAM: 4096 MB
+   - Storage: 30 GB
+
+TOOLS USED:
+-----------
+- tcpdump: Packet capture
+- tshark: Packet analysis
+- awk: Data processing
+- Python 3.11: ML development
+
